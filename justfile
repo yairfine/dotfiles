@@ -89,6 +89,8 @@ check:
     @printf "brew: "; command -v brew >/dev/null && echo "✓" || echo "✗ not found"
     @printf "git: "; command -v git >/dev/null && echo "✓" || echo "✗ not found"
     @printf "zsh: "; command -v zsh >/dev/null && echo "✓" || echo "✗ not found"
+    @printf "jq: "; command -v jq >/dev/null && echo "✓" || echo "✗ not found"
+    @printf "hjson: "; command -v hjson >/dev/null && echo "✓" || echo "✗ not found"
 
 # Show status of dotfiles
 status: check
@@ -111,7 +113,7 @@ load-agents:
     done
 
 # Merge vscode/settings.json into the VSCode user settings (repo values win)
-vscode:
+vscode: check
     #!/usr/bin/env bash
     set -euo pipefail
     dst="{{ HOME_TARGET }}/Library/Application Support/Code/User/settings.json"
