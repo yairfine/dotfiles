@@ -13,3 +13,6 @@
 
 # don't show line numbers
 --no-line-number
+
+# Hide file errors (broken links, symlink loops, no permission)
+--no-messages

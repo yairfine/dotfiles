@@ -6,3 +6,6 @@
 
 # exclude .git database dir
 --glob=!.git/
+
+# Hide file errors (broken links, symlink loops, no permission)
+--no-messages
